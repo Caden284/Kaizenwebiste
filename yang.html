@@ -115,8 +115,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;}
 }
 .mason figure:hover figcaption{opacity:1;transform:translateY(0);}
 [data-theme="dark"] .mason figcaption{color:#FAFAF8;background:linear-gradient(180deg,transparent,rgba(0,0,0,.85));}
-@media (max-width:900px){ .mason{columns:2;} }
-@media (max-width:560px){ .mason{columns:1;} }
+/* even grid for albums of mostly landscape photos */
+.mason.grid{columns:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+.mason.grid figure{margin:0;aspect-ratio:3/2;}
+.mason.grid figure img{width:100%;height:100%;object-fit:cover;}
+@media (max-width:900px){ .mason{columns:2;} .mason.grid{grid-template-columns:repeat(2,1fr);} }
+@media (max-width:560px){ .mason{columns:1;} .mason.grid{grid-template-columns:1fr;} }
 
 /* Featured — larger, landscape-friendly */
 .featured img{width:100%;aspect-ratio:auto;object-fit:contain;max-height:80vh;}
@@ -265,14 +269,17 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;}
     <p class="section-sub">Editorial and candid work — the discipline of a shutter waiting for a person to arrive.</p>
     <div class="mason">
       <figure><img src="port-photo-6.jpg" alt="Black and white portrait — glasses, thoughtful gaze" loading="lazy"/><figcaption>In black &amp; white — a study in restraint.</figcaption></figure>
+      <figure><img src="port-photo-34.jpg" alt="Studio portrait — blue embroidered dress, long hair in motion" loading="lazy"/><figcaption>Blue, and the hair in flight.</figcaption></figure>
+      <figure><img src="port-photo-31.jpg" alt="Candid portrait — red locs and black glasses, mid-sentence" loading="lazy"/><figcaption>Mid-sentence, red locs.</figcaption></figure>
       <figure><img src="port-photo-25.jpg" alt="Studio portrait, hand to face" loading="lazy"/><figcaption>Hand to cheek — the pause before a sentence.</figcaption></figure>
-      <figure><img src="port-photo-13.jpg" alt="Man at an event, camera raised, black and white" loading="lazy"/><figcaption>Behind the lens.</figcaption></figure>
-      <figure><img src="port-photo-5.jpg" alt="Portrait in red on staircase" loading="lazy"/><figcaption>The staircase — evening light and posture.</figcaption></figure>
-      <figure><img src="port-photo-14.jpg" alt="Portrait in black dress, cascading hair" loading="lazy"/><figcaption>Long hair, longer silence.</figcaption></figure>
-      <figure><img src="port-photo-12.jpg" alt="Portrait in olive dress on a marble staircase" loading="lazy"/><figcaption>The olive dress.</figcaption></figure>
+      <figure><img src="port-photo-32.jpg" alt="Candid portrait — headphones and tortoiseshell glasses, eyes down" loading="lazy"/><figcaption>Headphones on, world off.</figcaption></figure>
+      <figure><img src="port-photo-5.jpg" alt="Portrait in red on a staircase" loading="lazy"/><figcaption>The staircase — evening light and posture.</figcaption></figure>
+      <figure><img src="port-photo-13.jpg" alt="Portrait in a black dress, long cascading hair" loading="lazy"/><figcaption>Long hair, longer silence.</figcaption></figure>
+      <figure><img src="port-photo-29.jpg" alt="Candid — two students on campus, one in headphones, mid-laugh" loading="lazy"/><figcaption>Midday, mid-laugh.</figcaption></figure>
+      <figure><img src="port-photo-14.jpg" alt="Black and white portrait — curly hair, hands raised to glasses" loading="lazy"/><figcaption>Curls, glasses, a held breath.</figcaption></figure>
+      <figure><img src="port-photo-11.jpg" alt="Portrait in an olive dress on a marble staircase" loading="lazy"/><figcaption>The olive dress.</figcaption></figure>
+      <figure><img src="port-photo-33.jpg" alt="Candid — headphones on, phone in hand, walking" loading="lazy"/><figcaption>Somewhere to be.</figcaption></figure>
       <figure><img src="port-photo-4.jpg" alt="Studio portrait — poised" loading="lazy"/><figcaption>Studio, still.</figcaption></figure>
-      <figure><img src="port-photo-2.jpg" alt="Man walking with headphones on a lawn" loading="lazy"/><figcaption>Sunlight, in stride.</figcaption></figure>
-      <figure><img src="port-photo-8.jpg" alt="Portrait with newsboy cap in profile" loading="lazy"/><figcaption>In profile.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -282,45 +289,58 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;}
   <div class="container reveal">
     <span class="eyebrow">BVI · Home 🇻🇬</span>
     <h2 class="section-title">Where the frames <em style="font-family:var(--yang-serif);font-style:italic;">learned color.</em></h2>
-    <p class="section-sub">Emancipation Festival, carnival regalia, stilt walkers, and the small joys of a small island — the visual grammar I grew up in.</p>
-    <div class="mason">
+    <p class="section-sub">Emancipation Festival, carnival regalia, Road Town on an ordinary afternoon — the visual grammar I grew up in.</p>
+    <div class="mason grid">
       <figure><img src="port-photo-21.jpg" alt="Stilt walkers in green, gold and white at BVI Emancipation Festival" loading="lazy"/><figcaption>Stilt walkers, Emancipation Festival.</figcaption></figure>
+      <figure><img src="port-photo-26.jpg" alt="Road Town, Tortola — shopfronts, palms and green hills under a big sky" loading="lazy"/><figcaption>Road Town, an ordinary afternoon.</figcaption></figure>
       <figure><img src="port-photo-19.jpg" alt="71st BVI Emancipation Festival jerseys" loading="lazy"/><figcaption>71st — Unity Thrive.</figcaption></figure>
       <figure><img src="port-photo-22.jpg" alt="Carnival dancers in teal and pink feathers" loading="lazy"/><figcaption>Teal and pink, feather and light.</figcaption></figure>
-      <figure><img src="port-photo-23.jpg" alt="Two carnival performers in bejeweled costume" loading="lazy"/><figcaption>Two masqueraders, one grin.</figcaption></figure>
+      <figure><img src="port-photo-27.jpg" alt="Sign: Welcome to the Noel Lloyd Positive Action Movement Park" loading="lazy"/><figcaption>Noel Lloyd Positive Action Movement Park.</figcaption></figure>
+      <figure><img src="port-photo-23.jpg" alt="Two carnival performers in bejeweled costume" loading="lazy" style="object-position:50% 28%"/><figcaption>Two masqueraders, one grin.</figcaption></figure>
+      <figure><img src="port-photo-28.jpg" alt="Green hills over a Tortola parking lot, a rock face cut into the slope" loading="lazy"/><figcaption>The hills, cut open and still green.</figcaption></figure>
       <figure><img src="port-photo-20.jpg" alt="Young Virgin Gorda Easter Festival Princess in blue" loading="lazy"/><figcaption>Virgin Gorda — the next generation.</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- Campus & Milestones -->
+<!-- Graduation Season -->
 <section class="section" style="background:var(--paper);">
   <div class="container reveal">
-    <span class="eyebrow">Campus &amp; Milestones</span>
-    <h2 class="section-title">Graduations, GSU, the everyday.</h2>
-    <p class="section-sub">Coverage that treats the subject as the story — because they are.</p>
+    <span class="eyebrow">Graduation Season</span>
+    <h2 class="section-title">The walk, the cap, the <em style="font-family:var(--yang-serif);font-style:italic;">proof.</em></h2>
+    <p class="section-sub">Studio sets, campus steps and the people who showed up — graduates, photographed like the milestone it is.</p>
     <div class="mason">
+      <figure><img src="port-photo-35.jpg" alt="Graduate in a black gown with blue trim, cap raised high, heel kicked up" loading="lazy"/><figcaption>Cap up, heel kicked.</figcaption></figure>
+      <figure><img src="port-photo-1.jpg" alt="Graduate reading in the library stacks" loading="lazy"/><figcaption>Between the shelves.</figcaption></figure>
+      <figure><img src="port-photo-38.jpg" alt="Graduate in a Georgia State sweatshirt and cap, hands framing a smile" loading="lazy"/><figcaption>Nails done, cap on.</figcaption></figure>
+      <figure><img src="port-photo-8.jpg" alt="Graduate in cap and gown walking a downtown Atlanta sidewalk" loading="lazy"/><figcaption>Walking it out — downtown Atlanta.</figcaption></figure>
+      <figure><img src="port-photo-37.jpg" alt="Graduate holding up a phone showing a childhood photo" loading="lazy"/><figcaption>Then, held up to now.</figcaption></figure>
       <figure><img src="port-photo-17.jpg" alt="Graduate with family after the ceremony" loading="lazy"/><figcaption>The whole crew showed up.</figcaption></figure>
-      <figure><img src="port-photo-1.jpg" alt="Graduate reading in the library" loading="lazy"/><figcaption>Between the shelves.</figcaption></figure>
-      <figure><img src="port-photo-16.jpg" alt="Students descending a staircase, mid-day" loading="lazy"/><figcaption>Between classes.</figcaption></figure>
-      <figure><img src="port-photo-7.jpg" alt="Graduate walking on a downtown Atlanta sidewalk" loading="lazy"/><figcaption>Walking it out — downtown Atlanta.</figcaption></figure>
+      <figure><img src="port-photo-39.jpg" alt="Graduate crouching in cap and Jamaican-flag stole, Panther claw raised" loading="lazy"/><figcaption>Green, gold and a Panther claw.</figcaption></figure>
+      <figure><img src="port-photo-12.jpg" alt="Graduate in cap and gown on the steps of a Georgia State building" loading="lazy"/><figcaption>Top of the steps.</figcaption></figure>
+      <figure><img src="port-photo-36.jpg" alt="Graduate in a white dress and cap, seated, chin on hand" loading="lazy"/><figcaption>A quiet moment before the noise.</figcaption></figure>
+      <figure><img src="port-photo-40.jpg" alt="Graduate beside the Georgia State panther statue" loading="lazy"/><figcaption>With the panther, downtown.</figcaption></figure>
       <figure><img src="port-photo-3.jpg" alt="Studio portrait, graduate holding cap" loading="lazy"/><figcaption>Cap, held.</figcaption></figure>
-      <figure><img src="port-photo-9.jpg" alt="Student in orange sweatshirt with earphones, walking on campus" loading="lazy"/><figcaption>Between classes, take two.</figcaption></figure>
+      <figure><img src="port-photo-41.jpg" alt="Graduate in cap and gown outside the Georgia State bookstore" loading="lazy"/><figcaption>Outside the bookstore, finally done.</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- Events & Movement -->
+<!-- Campus & the Everyday -->
 <section class="section">
   <div class="container reveal">
-    <span class="eyebrow">Events &amp; Movement</span>
-    <h2 class="section-title">Moments with a heartbeat.</h2>
-    <p class="section-sub">Stage, room, sideline — the frames where energy is the subject.</p>
+    <span class="eyebrow">Campus &amp; the Everyday</span>
+    <h2 class="section-title">Between classes, <em style="font-family:var(--yang-serif);font-style:italic;">in motion.</em></h2>
+    <p class="section-sub">Lawns, staircases, stages and the rooms in between — the frames where Atlanta keeps moving.</p>
     <div class="mason">
-      <figure><img src="port-photo-11.jpg" alt="Two people in formal wear at a Collegiate 100 event" loading="lazy"/><figcaption>Collegiate 100 — the room in gold.</figcaption></figure>
+      <figure><img src="port-photo-16.jpg" alt="Students descending a staircase, mid-day" loading="lazy"/><figcaption>Between classes.</figcaption></figure>
+      <figure><img src="port-photo-10.jpg" alt="Two people in formal wear at a Collegiate 100 event, gold backdrop" loading="lazy"/><figcaption>Collegiate 100 — the room in gold.</figcaption></figure>
+      <figure><img src="port-photo-2.jpg" alt="Man walking with headphones on a lawn" loading="lazy"/><figcaption>Sunlight, in stride.</figcaption></figure>
+      <figure><img src="port-photo-30.jpg" alt="Motion-blurred street portrait — someone walking with lunch in hand" loading="lazy"/><figcaption>Lunch, in motion.</figcaption></figure>
       <figure><img src="port-photo-18.jpg" alt="Rapper performing on stage under magenta lights" loading="lazy"/><figcaption>Under the magenta.</figcaption></figure>
+      <figure><img src="port-photo-7.jpg" alt="Student in an orange sweatshirt with earphones, walking on campus" loading="lazy"/><figcaption>Between classes, take two.</figcaption></figure>
       <figure><img src="port-photo-24.jpg" alt="Man with backpack walking a lawn on a sunny day" loading="lazy"/><figcaption>White polo, headphones in.</figcaption></figure>
-      <figure><img src="port-photo-10.jpg" alt="Man walking on a football field with a stadium in the background" loading="lazy"/><figcaption>Between drills.</figcaption></figure>
+      <figure><img src="port-photo-9.jpg" alt="Portrait in a newsboy cap, in profile" loading="lazy"/><figcaption>In profile.</figcaption></figure>
     </div>
   </div>
 </section>
