@@ -430,6 +430,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;}
 .tile.code:hover .tile-inner{background:#0A121B;}
 
 /* Design brief tile */
+.tile.film .film-badge{position:absolute;left:16px;top:16px;z-index:2;padding:7px 12px;border-radius:999px;background:rgba(15,23,32,.72);backdrop-filter:blur(6px);color:#FAFAF8;font-family:var(--yin-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;}
 .tile.design .tile-inner{
   background:
     radial-gradient(70% 100% at 100% 0%, rgba(143,169,142,.25) 0, transparent 60%),
@@ -437,7 +438,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;}
     linear-gradient(135deg,#1E3A5F 0%,#152B47 100%);
   color:var(--warm-white);padding:0;
 }
-.tile.design a{
+.tile.design a.tile-inner{
   display:flex;flex-direction:column;height:100%;padding:28px;color:inherit;justify-content:space-between;gap:20px;
 }
 .tile.design .kicker{font-family:var(--yin-mono);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--sage-soft);}
@@ -1023,6 +1024,22 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offse
       <div class="tst-track" id="tstTrack">
         <article class="tst-card">
           <span class="tst-mark">"</span>
+          <p class="tst-quote">Caden is such a big personality and is able to easily grasp the audience attention, allowing for students who may be more introverted to be captivated the same way.</p>
+          <div class="tst-person">
+            <div class="tst-avatar" aria-hidden="true">JL</div>
+            <div><div class="tst-name">Jaycie Loud</div><div class="tst-role">Assistant Director · Leadership &amp; Service · Georgia State University</div></div>
+          </div>
+        </article>
+        <article class="tst-card">
+          <span class="tst-mark">"</span>
+          <p class="tst-quote">You were brilliant on that stage! Glad to have been able to support you! Well done! Cheering you on as you continue to achieve more milestones in your education and career! No Limits!</p>
+          <div class="tst-person">
+            <div class="tst-avatar" aria-hidden="true">PB</div>
+            <div><div class="tst-name">Peace Bamidele</div><div class="tst-role">Global Social Impact Supervisor · UPS</div></div>
+          </div>
+        </article>
+        <article class="tst-card">
+          <span class="tst-mark">"</span>
           <p class="tst-quote">Working with Caden at the International Youth Advocate Summit was a masterclass in strategic storytelling. He has a unique gift for translating complex data into impactful human narratives.</p>
           <div class="tst-person">
             <div class="tst-avatar"><img src="avatar-1.svg" alt="" /></div>
@@ -1073,6 +1090,23 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offse
 
     <div class="masonry reveal" id="masonry">
 
+      <!-- FILM — ONE SIGNAL -->
+      <div class="tile film" data-cat="design" style="--r:4/5">
+        <a href="/?intro" class="tile-inner" aria-label="Watch ONE SIGNAL, the 60-second film">
+          <img src="film-one-signal.jpg" alt="ONE SIGNAL film — the opening frame: a portrait split between blueprint and photograph" loading="lazy" />
+          <span class="film-badge">▶ Watch · 60 s</span>
+          <div class="tile-info"><div class="kind">Film · Motion · 2026</div><div class="title">ONE SIGNAL.</div></div>
+        </a>
+      </div>
+
+      <!-- PHOTO — Graduation Season -->
+      <div class="tile" data-cat="photo" style="--r:2/3">
+        <div class="tile-inner">
+          <img src="port-photo-38.jpg" alt="Graduate in a Georgia State sweatshirt and cap, hands framing a smile" loading="lazy" />
+          <div class="tile-info"><div class="kind">Photography · Graduation</div><div class="title">Nails done, cap on.</div></div>
+        </div>
+      </div>
+
       <!-- WEBSITE — G.E.M.S De La Rosa -->
       <div class="tile site" data-cat="web" style="--r:4/3">
         <a href="https://www.gemsdelarosa.com/" target="_blank" rel="noopener" class="tile-inner">
@@ -1107,12 +1141,34 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offse
         </a>
       </div>
 
-      <!-- PHOTO — 1 -->
-      <div class="tile" data-cat="photo" style="--r:3/4">
+      <!-- PHOTO — Graduation Season -->
+      <div class="tile" data-cat="photo" style="--r:2/3">
         <div class="tile-inner">
-          <img src="port-photo-1.jpg" alt="Graduate portrait — reading in the library" loading="lazy" />
-          <div class="tile-info"><div class="kind">Photography</div><div class="title">Between the shelves.</div></div>
+          <img src="port-photo-35.jpg" alt="Graduate in a black gown with blue trim, cap raised high" loading="lazy" />
+          <div class="tile-info"><div class="kind">Photography · Graduation</div><div class="title">Cap up, heel kicked.</div></div>
         </div>
+      </div>
+
+      <!-- CODE — Kaizen agent -->
+      <div class="tile code" data-cat="code" style="--r:4/5">
+        <a href="yin.html" class="tile-inner">
+          <div class="code-head-tile">
+            <span class="dot-r" style="width:9px;height:9px;border-radius:999px;background:#EE6A5F;display:inline-block;"></span>
+            <span class="dot-y" style="width:9px;height:9px;border-radius:999px;background:#F5BE4F;display:inline-block;"></span>
+            <span class="dot-g" style="width:9px;height:9px;border-radius:999px;background:#61C554;display:inline-block;"></span>
+            <span class="file-tile">kaizen-agent</span>
+          </div>
+          <div class="code-body-tile">
+            <div>
+              <div class="repo-title">Kaizen — Personal AI Agent</div>
+              <div class="repo-desc">A self-hosted Claude agent that drafts replies, schedules and invoices across email, calendar and SMS — every action approved first. Saves ~7 hours a week.</div>
+            </div>
+            <div class="repo-meta">
+              <span class="lang">AI agent · 2026</span>
+              <span class="link">See on Yin →</span>
+            </div>
+          </div>
+        </a>
       </div>
 
       <!-- WEBSITE — Rapha's -->
@@ -1127,6 +1183,91 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offse
         </a>
       </div>
 
+      <!-- PHOTO — Faces, held -->
+      <div class="tile" data-cat="photo" style="--r:2/3">
+        <div class="tile-inner">
+          <img src="port-photo-34.jpg" alt="Studio portrait — blue embroidered dress, long hair in motion" loading="lazy" />
+          <div class="tile-info"><div class="kind">Photography · Portrait</div><div class="title">Blue, and the hair in flight.</div></div>
+        </div>
+      </div>
+
+      <!-- CODE — TimeSync -->
+      <div class="tile code" data-cat="code" style="--r:4/5">
+        <a href="https://github.com/Caden284/TimeSync-Scheduling" target="_blank" rel="noopener" class="tile-inner">
+          <div class="code-head-tile">
+            <span class="dot-r" style="width:9px;height:9px;border-radius:999px;background:#EE6A5F;display:inline-block;"></span>
+            <span class="dot-y" style="width:9px;height:9px;border-radius:999px;background:#F5BE4F;display:inline-block;"></span>
+            <span class="dot-g" style="width:9px;height:9px;border-radius:999px;background:#61C554;display:inline-block;"></span>
+            <span class="file-tile">TimeSync-Scheduling</span>
+          </div>
+          <div class="code-body-tile">
+            <div>
+              <div class="repo-title">TimeSync</div>
+              <div class="repo-desc">Shift-scheduling platform — OR-Tools constraint optimization with a Claude copilot.</div>
+            </div>
+            <div class="repo-meta">
+              <span class="lang">Code · GitHub</span>
+              <span class="link">View repo →</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- DESIGN — P2 Social 2.0 Keynote -->
+      <div class="tile design" data-cat="design" style="--r:5/6">
+        <a href="p2-social.html" target="_blank" rel="noopener" class="tile-inner">
+          <div class="doc-mark">Keynote · v2</div>
+          <div>
+            <div class="kicker">Design · Social Strategy</div>
+            <div class="title">P2 Social 2.0 —<br/>Keynote.</div>
+            <div class="body">A visual keynote presenting the next chapter of the P2 social program — voice, cadence, content pillars, and rollout, delivered as a self-contained deck.</div>
+          </div>
+          <div class="cta">Open the keynote →</div>
+        </a>
+      </div>
+
+      <!-- CODE — Mentora -->
+      <div class="tile code" data-cat="code" style="--r:4/5">
+        <a href="https://github.com/Caden284/Mentora" target="_blank" rel="noopener" class="tile-inner">
+          <div class="code-head-tile">
+            <span class="dot-r" style="width:9px;height:9px;border-radius:999px;background:#EE6A5F;display:inline-block;"></span>
+            <span class="dot-y" style="width:9px;height:9px;border-radius:999px;background:#F5BE4F;display:inline-block;"></span>
+            <span class="dot-g" style="width:9px;height:9px;border-radius:999px;background:#61C554;display:inline-block;"></span>
+            <span class="file-tile">mentora</span>
+          </div>
+          <div class="code-body-tile">
+            <div>
+              <div class="repo-title">Mentora</div>
+              <div class="repo-desc">Micro-mentoring mobile app — questions by text, audio, or video build a searchable knowledge base.</div>
+            </div>
+            <div class="repo-meta">
+              <span class="lang">Code · GitHub</span>
+              <span class="link">View repo →</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- PHOTO — Graduation Season -->
+      <div class="tile" data-cat="photo" style="--r:4/5">
+        <div class="tile-inner">
+          <img src="port-photo-41.jpg" alt="Graduate in cap and gown outside the Georgia State bookstore" loading="lazy" style="object-position:50% 78%" />
+          <div class="tile-info"><div class="kind">Photography · Graduation</div><div class="title">Outside the bookstore, finally done.</div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="reveal" style="margin-top:56px;text-align:center;padding:40px;border:1px dashed var(--line);border-radius:var(--radius);">
+      <p style="color:var(--slate);font-size:16px;">A curated slice of the work — the full archive lives on the sub-pages.</p>
+      <div style="margin-top:20px;display:inline-flex;gap:12px;flex-wrap:wrap;justify-content:center;">
+        <a class="btn btn-primary" href="yang.html">Full portfolio on Yang →</a>
+        <a class="btn btn-ghost" href="yin.html">Technical projects on Yin →</a>
+      </div>
+    </div>
+
+    <div style="display:none;">
+      <!-- Hidden — additional tiles moved to subpages -->
       <!-- CODE — Steady -->
       <div class="tile code" data-cat="code" style="--r:4/5">
         <a href="https://github.com/Caden284/smart-study-tracker" target="_blank" rel="noopener" class="tile-inner">
@@ -1149,6 +1290,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offse
         </a>
       </div>
 
+
+      <!-- PHOTO — 1 -->
+      <div class="tile" data-cat="photo" style="--r:3/4">
+        <div class="tile-inner">
+          <img src="port-photo-1.jpg" alt="Graduate portrait — reading in the library" loading="lazy" />
+          <div class="tile-info"><div class="kind">Photography</div><div class="title">Between the shelves.</div></div>
+        </div>
+      </div>
+
+
       <!-- PHOTO — 2 -->
       <div class="tile" data-cat="photo" style="--r:2/3">
         <div class="tile-inner">
@@ -1157,90 +1308,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offse
         </div>
       </div>
 
-      <!-- DESIGN — P2 Social 2.0 Keynote -->
-      <div class="tile design" data-cat="design" style="--r:5/6">
-        <a href="p2-social.html" target="_blank" rel="noopener" class="tile-inner">
-          <div class="doc-mark">Keynote · v2</div>
-          <div>
-            <div class="kicker">Design · Social Strategy</div>
-            <div class="title">P2 Social 2.0 —<br/>Keynote.</div>
-            <div class="body">A visual keynote presenting the next chapter of the P2 social program — voice, cadence, content pillars, and rollout, delivered as a self-contained deck.</div>
-          </div>
-          <div class="cta">Open the keynote →</div>
-        </a>
-      </div>
-
-      <!-- CODE — Time Sync (hidden on home; full list on Yin) -->
-      <div class="tile code" data-cat="code" style="--r:4/5;display:none;">
-        <a href="https://github.com/Caden284/TimeSync-Scheduling" target="_blank" rel="noopener" class="tile-inner">
-          <div class="code-head-tile">
-            <span class="dot-r" style="width:9px;height:9px;border-radius:999px;background:#EE6A5F;display:inline-block;"></span>
-            <span class="dot-y" style="width:9px;height:9px;border-radius:999px;background:#F5BE4F;display:inline-block;"></span>
-            <span class="dot-g" style="width:9px;height:9px;border-radius:999px;background:#61C554;display:inline-block;"></span>
-            <span class="file-tile">TimeSync-Scheduling</span>
-          </div>
-          <div class="code-body-tile">
-            <div>
-              <div class="repo-title">TimeSync</div>
-              <div class="repo-desc">Shift-scheduling platform — OR-Tools constraint optimization with a Claude copilot.</div>
-            </div>
-            <div class="repo-meta">
-              <span class="lang">Code · GitHub</span>
-              <span class="link">View repo →</span>
-            </div>
-          </div>
-        </a>
-      </div>
-
-      <!-- PHOTO — 3 (hidden on home; more on Yang) -->
-      <div class="tile" data-cat="photo" style="--r:3/4;display:none;">
-        <div class="tile-inner">
-          <img src="port-photo-3.jpg" alt="Studio portrait — graduate, cap in hand" loading="lazy" />
-          <div class="tile-info"><div class="kind">Photography</div><div class="title">Cap, held.</div></div>
-        </div>
-      </div>
-
-      <!-- PHOTO — 4 (hidden on home; more on Yang) -->
-      <div class="tile" data-cat="photo" style="--r:2/3;display:none;">
-        <div class="tile-inner">
-          <img src="port-photo-4.jpg" alt="Studio portrait — poised" loading="lazy" />
-          <div class="tile-info"><div class="kind">Photography</div><div class="title">Studio, still.</div></div>
-        </div>
-      </div>
-
-    </div>
-
-    <div class="reveal" style="margin-top:56px;text-align:center;padding:40px;border:1px dashed var(--line);border-radius:var(--radius);">
-      <p style="color:var(--slate);font-size:16px;">A curated slice of the work — the full archive lives on the sub-pages.</p>
-      <div style="margin-top:20px;display:inline-flex;gap:12px;flex-wrap:wrap;justify-content:center;">
-        <a class="btn btn-primary" href="yang.html">Full portfolio on Yang →</a>
-        <a class="btn btn-ghost" href="yin.html">Technical projects on Yin →</a>
-      </div>
-    </div>
-
-    <div style="display:none;">
-      <!-- Hidden — additional tiles moved to subpages -->
-      <!-- CODE — Mentora -->
-      <div class="tile code" data-cat="code" style="--r:4/5">
-        <a href="https://github.com/Caden284/Mentora" target="_blank" rel="noopener" class="tile-inner">
-          <div class="code-head-tile">
-            <span class="dot-r" style="width:9px;height:9px;border-radius:999px;background:#EE6A5F;display:inline-block;"></span>
-            <span class="dot-y" style="width:9px;height:9px;border-radius:999px;background:#F5BE4F;display:inline-block;"></span>
-            <span class="dot-g" style="width:9px;height:9px;border-radius:999px;background:#61C554;display:inline-block;"></span>
-            <span class="file-tile">mentora</span>
-          </div>
-          <div class="code-body-tile">
-            <div>
-              <div class="repo-title">Mentora</div>
-              <div class="repo-desc">Micro-mentoring mobile app — questions by text, audio, or video build a searchable knowledge base.</div>
-            </div>
-            <div class="repo-meta">
-              <span class="lang">Code · GitHub</span>
-              <span class="link">View repo →</span>
-            </div>
-          </div>
-        </a>
-      </div>
 
       <!-- PHOTO — 6 -->
       <div class="tile" data-cat="photo" style="--r:2/3">
@@ -1382,7 +1449,7 @@ const io = new IntersectionObserver((entries)=>{
       io.unobserve(e.target);
     }
   });
-},{threshold:.12, rootMargin:'0px 0px -60px 0px'});
+},{threshold:0, rootMargin:'0px 0px -60px 0px'});
 document.querySelectorAll('.reveal, #skillsList').forEach(el=>io.observe(el));
 
 // Accordion
