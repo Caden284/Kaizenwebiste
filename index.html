@@ -483,7 +483,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;}
 .reveal.in{opacity:1;transform:none;}
 
 /* ========== Kaizen philosophy section ========== */
-.kaizen-section{padding:120px 0;background:linear-gradient(180deg,var(--warm-white) 0,#F7F6F1 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.kaizen-section{overflow-x:hidden;overflow-x:clip;padding:120px 0;background:linear-gradient(180deg,var(--warm-white) 0,#F7F6F1 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
 .kaizen-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center;}
 .kaizen-mark{
   position:relative;text-align:center;padding:40px;
@@ -531,6 +531,22 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;}
 .socials a:active{transform:translateY(0) scale(.94);}
 .socials svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
 .nav .socials{margin-right:4px;}
+.hq-link{display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 13px;border-radius:999px;border:1px solid var(--line);font-family:var(--yin-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);white-space:nowrap;transition:.2s cubic-bezier(.2,.9,.3,1.2);}
+.hq-link:hover{background:var(--light-gray);border-color:var(--sage);transform:translateY(-1px);}
+.hq-link:active{transform:translateY(0) scale(.96);}
+.hq-dot{width:7px;height:7px;border-radius:999px;background:var(--sage);box-shadow:0 0 0 3px rgba(143,169,142,.22);}
+@media (max-width:960px){ .hq-full{display:none;} .hq-link{padding:0 11px;} }
+/* phones: keep the name on one line and everything in the bar */
+@media (max-width:480px){
+  .nav{inset:12px 12px auto 12px;padding:10px 12px 10px 16px;}
+  .brand{white-space:nowrap;gap:8px;}
+  .nav-cta{gap:5px;}
+  .nav .pill{padding:8px 12px;}
+  .hq-link{padding:0 9px;gap:5px;}
+  .hq-arrow{display:none;}
+}
+@media (max-width:380px){ .brand{font-size:14px;gap:6px;} .nav-cta{gap:3px;} .nav .pill{padding:7px 10px;} .nav{padding:9px 9px 9px 12px;} }
+@media (max-width:340px){ .nav{inset:8px 8px auto 8px;} .brand .dot{display:none;} }
 @media (max-width:960px){ .nav .socials{display:none;} }
 
 /* Footer social row */
@@ -688,6 +704,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offse
         <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg>
       </a>
     </div>
+    <a class="hq-link" href="https://kaizenhq20.vercel.app/" target="_blank" rel="noopener" title="Kaizen HQ"><span class="hq-dot" aria-hidden="true"></span><span class="hq-full">Kaizen&nbsp;</span>HQ<span class="hq-arrow" aria-hidden="true">&nbsp;↗</span></a>
     <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
       <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
       <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
@@ -1386,6 +1403,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offse
         <li><a href="https://www.facebook.com/caden.fahie" target="_blank" rel="noopener">Facebook</a></li>
         <li><a href="https://www.youtube.com/@Kaizen_284" target="_blank" rel="noopener">YouTube</a></li>
         <li><a href="https://github.com/Caden284" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://kaizenhq20.vercel.app/" target="_blank" rel="noopener">Kaizen HQ ↗</a></li>
       </ul>
       <div class="footer-social" aria-label="Follow on social">
         <a href="https://www.instagram.com/kaizen_284/?hl=en" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
